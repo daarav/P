@@ -1,0 +1,424 @@
+* {
+    box-sizing: border-box;
+    font-family: "Edu NSW ACT Hand Pre", cursive;
+    color: #ffffff;
+    user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+}
+
+h1 { font-size: 3.5em;}
+
+h2 { font-size: 2.7em;}
+
+h3 { font-size: 2em;}
+
+p { font-size: 1.25em; }
+
+button {
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 10px 10px;
+    border-radius: 15px;
+    color: black;
+    background-color: #ffffff;
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 99vh;
+    background-image: linear-gradient(0deg,
+            rgba(0, 0, 0, 1),
+            rgba(0, 0, 0, 0.3)), url("../images/asssi1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+
+/*FAST_FACTS*/
+#fast_facts .container,
+#soft_skills .container,
+#hard_skills .container,
+#about_me .container {
+    text-align: center;
+    padding: 200px 20px;
+    background-color: black;
+    color: white;
+}
+
+/*SECTION_ABOUT_ME*/
+section .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 500px;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+  }
+  
+  /*+++++++++++++++++++++++++++++++++++++++++++*/
+  .tech-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+  }
+  
+  .tech-icons img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    background: white;
+    padding: 5px;
+    border-radius: 10px;
+  }
+/* ================= SLIDERS GENERALES ================= */
+
+.image-slider,
+.about-slider,
+.unity-slider,
+.rutas-slider {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+:is(.image-slider, .about-slider, .unity-slider, .rutas-slider) img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+:is(.image-slider, .about-slider, .unity-slider, .rutas-slider) button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+:is(.image-slider, .about-slider, .unity-slider, .rutas-slider) button:hover {
+    background: rgba(255,255,255,0.8);
+    color: black;
+}
+
+/* BOTONES */
+:is(.prev, .about-prev, .unity-prev, .rutas-prev) {
+    left: 10px;
+}
+
+:is(.next, .about-next, .unity-next, .rutas-next) {
+    right: 10px;
+}
+
+/* RESPONSIVE SLIDERS */
+
+.tipo-linea {
+    display: flex;
+    align-items: baseline;
+    justify-content: left;
+    gap: 10px;
+}
+
+.fact,
+.soft,
+.hard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1px;
+}
+
+:is(.fact, .soft, .hard, .tipo-linea, .codigo-linea, .tecnologias-linea) :is(h3, p) {
+    margin: 0;
+}
+
+.codigo-linea,
+.tecnologias-linea {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.codigo-linea {
+    justify-content: flex-end;
+}
+
+.tecnologias-linea {
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.codigo-linea .tech-icons,
+.tecnologias-linea .tech-icons {
+    align-items: center;
+}
+
+.tecnologias-linea .tech-icons {
+    gap: 10px;
+}
+.titulo-proyecto {
+    text-align: center;
+    width: 100%;
+    margin: 0 auto 20px auto;
+}
+
+.texto{
+    font-size: 15px;
+}
+/* SECTION_NO_QUALIFY */
+
+#no_qualify {
+    background-color: black;
+}
+
+#no_qualify .container,
+#project_unity .container,
+#id_rutas .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 500px;
+    align-items: center;
+    gap: 40px;
+    padding: 120px 40px;
+    background-color: black;
+}
+
+.feedback-card {
+    position: relative;
+    min-height: 430px;
+    padding: 40px;
+    border: 2px solid white;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.05);
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.feedback-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.12);
+}
+    /*
+                ███████╗███████╗███████╗    ██╗   ██╗ ██████╗ ██╗   ██╗
+                ██╔════╝██╔════╝██╔════╝    ╚██╗ ██╔╝██╔═══██╗██║   ██║
+                ███████╗█████╗  █████╗       ╚████╔╝ ██║   ██║██║   ██║
+                ╚════██║██╔══╝  ██╔══╝        ╚██╔╝  ██║   ██║██║   ██║
+                ███████║███████╗███████╗       ██║   ╚██████╔╝╚██████╔╝
+                ╚══════╝╚══════╝╚══════╝       ╚═╝    ╚═════╝  ╚═════╝
+
+                     .      +###%%%%%%%%%#+-.  .   :=*+   .                        
+                        . .#%###%%%%%%%%%%%%%%%%%%%%%%#%*+-                        
+    .             .      +=%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*:                         
+              .          :#%%%%%%%%%%%%%%%%%%%%%%%%%%%%#*.             ..          
+     .                    *%%%%##%%%%%%%%%%%%%%%%%%%%%%%=       .    .             
+ .                       *%%%%%%%---:--+#%%%%%%%%%%%#%%%%*+-   ..    .             
+                  .    :+##**#%%+--::::::::::::::--+=-====--=++:      .            
+    .             :+*+=--==-===+=-=---::::::::::===+-:-:-:::-=::*-     .           
+      .   .  .   **-:::====+++--:+===::+####*::-+#===####*+==--::#.    .           
+                :*::-=+**+###*+#*--######%%%########+*#%#*++#+=::=-                
+        .       *---=#*#*=*#%%%#+##%%%###%#%##%%%%*##==#%%%#+*+--:*.               
+               ++::==**+=#%%%%%%#*%%%%%####%#%%%%#*%=+%%%%%%#++=-:=#.              
+              :#::--=*#%#%%%%%%%#*#####==--==%###**%#%%%%%%%#*+--:-+=      .       
+              *-::-==*+#%%%%%##%**%%%%*+==-=-+###%+#%%%%%%#***+-::--*:             
+.         .  *+--:-==-++*#%%%##*####=--*:-:++==*###++#%%%%#+*==-::--=#:            
+            *=--::::-:-*+#****#+=+=-=*=:::::+==-=+==+*****#++-::::--==#   .        
+           ++=--:::::-=+=+===----=+*=-=:=::::*--==-----==-===-:::::-=-*=           
+          .#+=--:::::=-=----=+++=-:::-=+*##*+:-:-::--=+*=------::::---+#.          
+          -*:=----:--=====+**==:-==-+%%%%%%%%%%#++*::-=* :-+**=--:::-=-=+      .  .
+      .   #-=--::---*.      *==-:-*%#%%%#%###%#%##-::-+-     +=-::::--=-*:      .  
+  .      *+---::::--* .     ====:::::::+----+::::::::-*       *-:::::+--=#         
+.       :*-=::::::-+-        *+---:::::-=--:::::::::=#.       *-::::::---*:        
+       .#==--:::::-#.         **=-:::::::++=::::::-*++     .  +=::::::--=-*     .  
+    .  *+----:::::=*     .    +--+=-::--:::::::-=*=-+-     .  =+-:::::----*.       
+      -*-=:::::::-==        -##--+=*==--:::::-=++=--*+:  .    =+-::::::-=-=+       
+      #-=-:-:::::-=- .    .#=+#-----==+#####*+==----*+=#:     =+-::::::-:=:#.      
+     ++:-:-::::::-+:     .*==+++-----+--------=-----*#+++#:   -*-::::::----==      
+    .#:=-::::::::-+.   .*++====++-----=+-----------++=====*.  -*--::::::--=:*..    
+    =+--=-:::::::-*..-+%%*=+======+=---===-------++--====##%#*=#--:::::--====*     
+    #==--::::::::-*%###%%%%*=========*+=======+*+--=+==+%#####%#--:::::::----*:    
+   -*-=--::::::::-*%##%%%%%%%%*======+%%%#+%%%#*+====+#%%%##%%%#=-:::::::--+--*    
+  .+++---::::::::-+%%%%%%%%%%%%%%%%**%%%%%##%%%%++==#%%%%%%%%%%%=-:::::::::===++   
+  .*+====+======++*%%%%%%%%%%%%%%%%%%%%%%#%*%%%%%%#%%%%%%%%%%%%%*++=====+=====+#.  
+  
+██╗  ██╗███████╗███████╗██████╗     ██╗    ██╗ █████╗ ████████╗ ██████╗██╗  ██╗██╗███╗   ██╗ ██████╗
+██║ ██╔╝██╔════╝██╔════╝██╔══██╗    ██║    ██║██╔══██╗╚══██╔══╝██╔════╝██║  ██║██║████╗  ██║██╔════╝
+█████╔╝ █████╗  █████╗  ██████╔╝    ██║ █╗ ██║███████║   ██║   ██║     ███████║██║██╔██╗ ██║██║  ███╗
+██╔═██╗ ██╔══╝  ██╔══╝  ██╔═══╝     ██║███╗██║██╔══██║   ██║   ██║     ██╔══██║██║██║╚██╗██║██║   ██║
+██║  ██╗███████╗███████╗██║         ╚███╔███╔╝██║  ██║   ██║   ╚██████╗██║  ██║██║██║ ╚████║╚██████╔╝
+╚═╝  ╚═╝╚══════╝╚══════╝╚═╝          ╚══╝╚══╝ ╚═╝  ╚═╝   ╚═╝    ╚═════╝╚═╝  ╚═╝╚═╝╚═╝  ╚═══╝ ╚═════╝
+    */
+.feedback-card h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.feedback-card p {
+    text-align: center;
+}
+
+.hover-feedback textarea {
+    width: 100%;
+    height: 160px;
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    resize: none;
+    color: black;
+    font-size: 1.1em;
+}
+
+.hover-feedback textarea::placeholder {
+    color: #555;
+}
+
+.hover-feedback button {
+    margin-top: 20px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.hover-message {
+    position: absolute;
+    left: 0;
+    bottom: -100%;
+    width: 100%;
+    padding: 25px;
+    background: white;
+    transition: 0.4s ease;
+}
+
+.hover-message p {
+    color: black;
+    margin: 0;
+}
+
+.hover-feedback.activo .hover-message {
+    bottom: 0;
+}
+
+.hover-feedback.activo button {
+    pointer-events: none;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.feedback-form label {
+    font-size: 0.95em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    line-height: 1.2;
+}
+
+.feedback-form input {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+/* SECTION_PROJECT_UNITY */
+
+/* Responsive */
+@media (max-width: 768px) {
+    section .container,
+    #no_qualify .container,
+    #project_unity .container,
+    #id_rutas .container {
+        grid-template-columns: 1fr;
+    }
+
+    #no_qualify .container {
+        padding: 80px 20px;
+    }
+
+    :is(.image-slider, .about-slider, .unity-slider, .rutas-slider) {
+        height: 300px;
+    }
+
+    .feedback-card {
+        min-height: auto;
+    }
+}
+/* SECTION_RUTAS */
+#project_unity .text-container,
+#id_rutas .text-container {
+    min-height: 500px;
+    max-height: 500px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+/* SCROLL POR SECCIONES */
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y proximity;
+}
+
+body {
+    overflow-y: scroll;
+}
+
+section {
+    min-height: 100vh;
+    scroll-snap-align: center;
+}
+
+footer {
+    scroll-snap-align: end;
+}
+
+/* EVITAR QUE LAS IMÁGENES SE PUEDAN ARRASTRAR */
+img {
+    -webkit-user-drag: none;
+    user-drag: none;
+    pointer-events: none;
+}
+
+button:disabled {
+    opacity: 0.25;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+footer .container {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 40px;
+}
+.tech-icons a {
+    cursor: pointer;
+    display: inline-flex;
+}
