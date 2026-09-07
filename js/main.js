@@ -173,23 +173,24 @@ const aboutSlides = [
             <h3 class="titulo-proyecto">Sobre mi</h3>
 
                 <p class="texto"> 
-                    Desde los 9 años frente a una computadora,en YouTube
-                    en juegos y sobre todo el CS 1.6
-                    recuerdo siempre preguntarme como estaban echos los juegos 
-                    y esa curiosidad me llevó a crear mapas para el Counter.
+                    Desde pequeño siempre tuve curiosidad por entender cómo funcionaban
+                    las cosas detrás de una computadora. Esa curiosidad comenzó con los
+                    videojuegos, creando mapas y explorando cómo estaban construidos, 
+                    y con el tiempo me llevó al mundo de la programación.
                     <br>
-                    Luego pase a los scripts y poco a poco al mundo de la programacion
-                    Empece con HTML por allá en el 2017, aunque en ese momento me parecía
-                    bastante tedioso por los <>.despues descubrí Java empeze compilando archivos .jar desde CMD
-                    y programando desde el block de notas.
                     <br>
-                    Me gusta java no se si pueda familiarizarme tanto con otro lenguaje 
-                    talves no es el mas popular o el mas facil 
-                    pero es el que disfruto programar.
+                    Comencé a programar con HTML y posteriormente descubrí Java, lenguaje
+                    con el que desarrollé gran parte de mi camino como programador. Con 
+                    el tiempo fui incorporando nuevas herramientas y tecnologías, pero 
+                    Java continúa siendo el lenguaje con el que más disfruto construir soluciones.
+                    <br>
+                    <br>
+                    Actualmente soy Ingeniero de Sistemas orientado al desarrollo backend, con 
+                    experiencia práctica en sistemas empresariales de ventas, logística e 
+                    inventarios. Me interesa crear herramientas que automaticen procesos, 
+                    organicen información y ayuden a las personas a trabajar de forma más eficiente.
                 </p>
                 <p class="texto"> 
-                    Actualmente soy estudiante de 10mo ciclo de la carrera de Ingeniería de Sistemas,
-                    apasionado por crear cosas y herramientas que optimicen el tiempo,
                     Porque si ya recorriste el camino, ¿por qué deberías volver a recorrerlo?
                 </p>
             <div class="fact technologies tecnologias-linea">
@@ -279,33 +280,44 @@ const aboutSlides = [
 
 // ================= PROJECT UNITY SLIDER =================
 
-const unitySlides = [
+const salesSlides = [
     {
-        image: "images/project_2024/1.png",
+        image: "images/project_2026_II/1.jpg",
         card: `
-            <h3 class="titulo-proyecto">Juego de Preguntas</h3>
+            <h3 class="titulo-proyecto">Sistema de Ventas </h3>
 
             <div class="fact tipo-linea">
                 <h3>Tipo:</h3>
-                <p>Proyecto educativo (2024)</p>
+                <p>Practicas Profesionales (2026)</p>
             </div>
 
             <div class="fact technologies tecnologias-linea">
                 <h3>Tecnologías:</h3>
                 <div class="tech-icons">
-                    <img src="images/u.png" alt="Unity">
-                    <img src="images/c.png" alt="C#">
+                    <img src="images/java.png" alt="Java">
+                    <img src="images/spring-logo.png" alt="Spring Boot">
+                    <img src="images/sqlserver.jpg" alt="sqlserver">
                 </div>
             </div>
 
             <div class="fact">
                 <p>
-                    Desarrollo de un juego educativo en Unity enfocado en reforzar conceptos
-                    de programación mediante preguntas, interacción visual y retroalimentación.
+                Desarrollé funcionalidades backend y APIs REST para la gestión 
+                de clientes, ventas y operaciones comerciales. Implementé reglas 
+                de negocio, validaciones y procesos de gestión de información, 
+                contribuyendo a centralizar y organizar las operaciones de venta del sistema.
                 </p>
             </div>
+                        <div class="fact codigo-linea">
+                <h3>Código</h3>
+                <div class="tech-icons">
+                    <a href="https://github.com/seyalexander/EASYCLOUD_GESTOR" target="_blank" rel="noopener noreferrer">
+                        <img src="images/tecnologia.png" alt="GitHub">
+                    </a>
+                </div>
+            </div>
         `
-    },
+    }    /*
     {
         image: "images/project_2024/2.png",
         card: `
@@ -325,7 +337,8 @@ const unitySlides = [
                 virtual.
             </p>
         `
-    },
+    }
+,
     {
         image: "images/project_2024/4.png",
         card: `
@@ -385,6 +398,7 @@ const unitySlides = [
             </p>
         `
     }
+        */
 ];
 
 // ================= PROJECT RUTAS SLIDER =================
@@ -397,7 +411,7 @@ const rutasSlides = [
 
             <div class="fact tipo-linea">
                 <h3>Tipo:</h3>
-                <p>Prácticas Profesionales (2026 - Actualidad)</p>
+                <p>Prácticas Profesionales (2026)</p>
             </div>
 
             <div class="fact technologies tecnologias-linea">
@@ -432,15 +446,13 @@ const rutasSlides = [
             <h3 class="titulo-proyecto">Proyecto</h3>
 
         <p class="texto">
-            Actualmente generan informacion en archivos Excel y se los entregan a sus empleados 
-            para verificar rutas de mantenimiento. Esto resulta poco eficiente y tedioso, ya que 
-            no es lo mas practico para este tipo de tareas.
+            La información de las rutas de mantenimiento se generaba mediante archivos
+            Excel que eran entregados a los empleados para su consulta, lo que hacía 
+            que el proceso fuera poco práctico y tedioso.
             <br><br>
-            La solucion que estoy desarrollando consiste en una aplicacion que procese esos archivos Excel, extraiga la informacion  
-            y la convierta en un formato mas estructurado y facil de visualizar.
-            <br><br>
-            Actualmente se encuentra en desarrollo, por lo que dependiendo 
-            de la fecha en la que revises este portafolio, puede que existan cambios o mejoras en la implementacion.
+            Desarrollé una aplicación capaz de procesar estos archivos Excel, extraer 
+            la información relevante y transformarla en una estructura organizada y 
+            fácil de visualizar, facilitando la consulta y gestión de las rutas de mantenimiento.
         </p>
 
         `
@@ -451,10 +463,10 @@ const rutasSlides = [
             <h3 class="titulo-proyecto">Arquitectura</h3>
 
             <p>
-            En esta ocasion ya estoy intentando utilizar la arquitectura
-            hexagonal utilizando por primera vez puertos
-            y adaptadores y desacoplando la base de datos
-            con los casos del negocio.
+            Durante el desarrollo también implementé una arquitectura hexagonal, 
+            utilizando puertos y adaptadores para desacoplar la lógica de negocio 
+            de la infraestructura y la base de datos, logrando una estructura más 
+            organizada, mantenible y preparada para futuras mejoras.
             </p>
 
         `
@@ -619,7 +631,7 @@ function crearSlider(slides, imageId, contentId, nextClass, prevClass) {
 
 crearSlider(slides, "slider-image", "card-content", ".next", ".prev");
 crearSlider(aboutSlides, "about-image", "about-content", ".about-next", ".about-prev");
-crearSlider(unitySlides, "unity-slider-image", "unity-card-content", ".unity-next", ".unity-prev");
+crearSlider(salesSlides, "unity-slider-image", "unity-card-content", ".unity-next", ".unity-prev");
 crearSlider(rutasSlides, "rutas-slider-image", "rutas-card-content", ".rutas-next", ".rutas-prev");
 
 // ================= PROTECCIÓN BÁSICA =================
